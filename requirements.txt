@@ -1,0 +1,23 @@
+fastapi
+uvicorn[standard]
+pydantic
+sse-starlette 
+python-dotenv
+
+langchain
+langchain-pinecone
+langchain-core
+langchain-community
+langchain-text-splitters
+
+faiss-cpu
+
+# ✅ Embeddings (open source via HuggingFace)
+sentence-transformers
+langchain-huggingface
+
+# ✅ LLM providers
+langchain-groq          # for Groq   :contentReference[oaicite:0]{index=0}
+langchain-google-genai  # for Gemini :contentReference[oaicite:1]{index=1}
+langchain-openai        # ONLY as a client wrapper for OpenRouter :contentReference[oaicite:2]{index=2}
+-e .

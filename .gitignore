@@ -1,0 +1,48 @@
+# --- secrets ---
+.env
+.env.* 
+secrets.json
+
+# --- python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+wheels/
+
+# --- tooling / caches ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- editors / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- envs ---
+legal-chatbot/
+venv/
+.venv/
+env/
+
+# --- logs / temp / uploads ---
+logs/
+*.log
+tmp/
+uploads/
+
+# --- local dbs ---
+*.sqlite
+*.db
+
+# --- optional: large data/models (prefer LFS or keep out) ---
+data/
+models/
